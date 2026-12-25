@@ -57,9 +57,9 @@ After a power loss, the lock folder can stay. Make sure that no launcher and no 
 | Status | Meaning |
 | --- | --- |
 | `0` | `ovos-installer` returned success, or a read-only mode printed its result. |
-| `1` | A check failed, the download failed, or a necessary input was not available. |
+| `1` | A check failed, the download failed, a necessary input was not available, or `ovos-installer` failed. |
 | `129`, `130`, `143` | The run got a hangup, a Ctrl+C or `:cancel`, or a termination signal. |
-| Other | The exit status of the installer. |
+| Other | Another exit status of `ovos-installer`. |
 
 Status `0` does not mean that voice works. Run the [setup check](check-setup.md).
 

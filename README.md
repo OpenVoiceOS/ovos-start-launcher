@@ -26,7 +26,7 @@ The device needs these:
 - A 64-bit operating system.
 - Linux. A Mac setup needs macOS. A Windows setup runs in Ubuntu in WSL2.
 - A normal user account with `sudo`. Do not run the command as root.
-- `git`.
+- `git` and `curl`.
 - Bash 4 or later.
 - No file or folder at `~/ovos-installer`.
 
